@@ -1,0 +1,8 @@
+<SearchPlugin xmlns="http://www.mozilla.org/2006/browser/search/" xmlns:os="http://a9.com/-/spec/opensearch/1.1/">
+<os:ShortName>Verda Filmejo</os:ShortName>
+<os:Description>Filmoj en Esperanto</os:Description>
+<os:InputEncoding>UTF-8</os:InputEncoding>
+<os:Image width="16" height="16">data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAIAAACQkWg2AAAAB3RJTUUH2QweCzIMZEDdUQAAAqxJREFUeJw1kj1I81AYhd/kXkNzqyn1DwcVilSj4A8KgiJVNAUFtyKKs5tDoZOIk5N0KKggjg6Co4M6iVTt5tBBF7G14g8odEhtC801uff9hvCd+eE5Zzjguq7nebZtb25uRqNR0zRHRkaOjo44557nSSnL5fLx8fHc3NzExMTT0xPZ2dkRQiSTybOzM8uyotFosVjM5/N9fX0DAwOKolxfXyeTSUKI53lCCFXTtJubm2w2G4vFMplMKpXq7+9/f3/P5XK/v78A0N3dPTU15bqu6qdUKp2cnDDGMplMe3s757ypqckfg4gA0NvbOzg4WKlUKKVSSjWbzRaLxVAopOs6AFxeXn5+fhqGwTlXVRUAOjo6FhcXQ6EQ55xSqlJKGWPlcvn8/BwAarVatVoNBoOGYfhVANDV1UUIEUI0Gg01EAgQQjRNS6fTj4+PhmHU6/VwODwzM6PrOuccAFzXFUIEg0HLstSVlZXZ2VnbthOJxNvb2/39veM44+PjkUgEAAghACCEQMSWlpbR0VFAxHq9/vHxgYi5XG5+fp4xdnBwgIiNRkMIUavVtra2Wltb9/b2EJFKKRljgUAAAC4uLgqFwuTk5NjYmC9WVdW27efnZ8MwhoaGAEBVFEUIAQCVSuXr68txHF3Xm5ubAUBRFAC4u7u7vb1dWFhYXl72PE/1TYSQq6urQqGgaRpjjFIKAIyxUql0enra2dm5urqqKIqUUoX/EUIIITjna2trw8PDAPD9/X14ePjw8BCLxeLxuOd5lFJARNd1ETGfz1uW1dbWtr29Xa1Wf35+NjY2GGOJROLl5QUR//7+pJQgpZRScs4RcXd31zRN0zSXlpbi8XhPT8/6+vrr66tPI6IQAvzPuK7LObdte39/f3p6OhKJmKaZSqV82nEc34uI/wDeM4W0y5oi9AAAAABJRU5ErkJggg==</os:Image>
+<os:Url type="text/html" method="GET" template="https://filmoj.net/sercxo/?s={searchTerms}">
+</os:Url>
+</SearchPlugin>
