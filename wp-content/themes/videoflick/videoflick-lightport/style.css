@@ -372,10 +372,6 @@ padding:7px 0;
 width:555px;
 }
 
-.commentslist li a {
-font-weight:700;
-background:url(images/dot.gif) repeat-x bottom left;
-}
 
 .commentslist li.alt {
 background:#FFFFFF;
@@ -458,18 +454,9 @@ color:#7F7F7F;
 margin:0 0 7px;
 }
 
-.pingslist li a {
-font-weight:700;
-background:url(images/dot.gif) repeat-x bottom left;
-}
 
 #commentform p {
 margin:1em 0;
-}
-
-#commentform p a {
-font-weight:700;
-background:url(images/dot.gif) repeat-x bottom left;
 }
 
 #author,#email,#url,#comment {
