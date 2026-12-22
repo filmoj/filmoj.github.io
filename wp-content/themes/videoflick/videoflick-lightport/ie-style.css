@@ -1,0 +1,27 @@
+.item {
+margin: 0px 5px 0px 5px;
+}
+
+#searchWrap input {
+margin-top:-12px;
+padding:0;
+}
+
+.item .comments-link {
+background:url(images/comments.jpg) bottom no-repeat;
+position:absolute;
+width:22px;
+height:19px;
+left:163px;
+top:280px;
+overflow:hidden;
+color:#5C5C5C;
+text-align:center;
+}
+
+#navi {
+width:790px;
+text-align:right;
+margin:5px 0px 10px 0px;
+float:left;
+}
